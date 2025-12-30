@@ -1,0 +1,19 @@
+from .base import IntentSet
+
+class HugIntentSet(IntentSet):
+    def __init__(self):
+        super().__init__(
+            name="hug",
+            intents={
+                "$Your file name$": {
+                    "examples": [
+                        "word1", "word2", "word3"
+                    ],
+                    "reply": [
+                        "response1",
+                        "response2",
+                        "response3"
+                    ]
+                }
+            }
+        )
